@@ -1,0 +1,5 @@
+Technical Skills
+ * Advanced Linear Algebra & Matrix Decompositions: Singular Value Decomposition (SVD), Truncated SVD, QR Decompositions, Eigen-Decompositions, Empirical Covariance Matrices, and Pull-Back Metric Tensors.
+ * Optimization & Numerical Stability: First-order gradients, analytical 2x2 Hessian matrices, Levenberg-Marquardt diagonal damping (λI), Quasi-Newton approximations (BFGS / L-BFGS), and Alternating Projections.
+ * Probabilistic Modeling & Information Theory: Kullback-Leibler (KL) Divergence for discrete and Gaussian distributions, Cross-Entropy Loss minimization, Shannon Entropy, and Latent Space Parameterizations.
+ * Programming & Computational Frameworks: Python, vectorized array operations in NumPy, linear algebra routines and optimization solvers in SciPy, automatic differentiation and Jacobian tracking in PyTorch, and neighbor search utilities in Scikit-Learn.

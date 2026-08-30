@@ -1,0 +1,4 @@
+Portfolio Highlights
+ * Production-Grade Randomized SVD Engine: Engineered a multi-stage sketching pipeline incorporating QR stabilization and subspace power iterations, effectively sharpening dominant singular spaces and dampening tail noise.
+ * Robust Damped Newton Optimizer: Developed an advanced optimization class that dynamically computes analytical Hessians, detects singular matrices, and applies Levenberg-Marquardt damping to successfully navigate difficult non-convex test beds like the Rosenbrock function.
+ * Riemannian Metric Space Module: Implemented a PyTorch-based neural decoder space capable of tracking automatic differentiation to compute Jacobian matrices, pull-back metric tensors, and Riemannian inner products on curved manifolds.

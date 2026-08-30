@@ -1,0 +1,4 @@
+Professional Skills Demonstrated
+ * Academic Translation: Seamlessly converting complex mathematical literature, matrix equations, and optimization proofs (such as Halko et al. and Riemannian pull-back metrics) into clean, executable codebases.
+ * Modular Software Architecture: Structuring reusable classes with clean initialization routines, encapsulated state variables, and standardized transformation methods.
+ * Rigorous Quantitative Validation: Verifying implementation correctness through synthetic data generation, test functions (Booth and Rosenbrock), and quantitative performance metrics like MSE, RMSE, and relative reconstruction error.

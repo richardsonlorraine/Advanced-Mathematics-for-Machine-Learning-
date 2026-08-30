@@ -1,0 +1,5 @@
+Executive Summary: This portfolio presents a rigorous collection of advanced mathematical frameworks and production-grade computational implementations across three primary domains: 
+* linear algebra and matrix factorization, 
+* second-order optimization and curvature landscapes, and 
+* non-linear manifold learning and Riemannian geometry. 
+Eschewing high-level library wrappers in favor of first-principles engineering, these projects build custom pipelines entirely from scratch using NumPy, SciPy, and PyTorch. Each implementation targets fundamental computational and mathematical bottlenecks—such as the prohibitive O(m2n+mn2) scaling limits of exact matrix factorizations, the heavy O(d3) cost of explicit Hessian inversions, and the distortion of global Euclidean metrics on non-linear surfaces—by deploying advanced methods like randomized Gaussian sketching matrices, Levenberg-Marquardt damping, and local tangent space approximations.

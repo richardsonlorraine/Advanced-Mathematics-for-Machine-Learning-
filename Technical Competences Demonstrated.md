@@ -1,0 +1,4 @@
+Technical Competences Demonstrated
+ * Vectorized Matrix Arithmetic: Exploiting NumPy’s optimized C-array structures to perform high-speed matrix multiplications, broadcasting, and slice indexing without explicit Python control loops.
+ * Dynamic Autograd Tracking: Leveraging PyTorch's computational graph to compute higher-order derivatives, gradient vectors, and localized sensitivities for complex neural architectures.
+ * Iterative Convergence Control: Establishing convergence criteria using relative changes in Frobenius norms, gradient vector thresholds, and delta tolerances to safely terminate optimization and matrix imputation loops.
